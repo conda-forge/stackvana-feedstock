@@ -1,4 +1,6 @@
-  lsst_pyver:
-    - "3.14"
-  eups_product:
-    - lsst_distrib
+lsst_pyver:
+  - "3.14"
+eups_product:
+  - lsst_distrib
+github_actions_labels:
+  - blacksmith-6vcpu-macos-latest  # [osx]
